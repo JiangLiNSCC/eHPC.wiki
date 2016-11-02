@@ -12,7 +12,7 @@ The basic framework was from the [NERSC-NEWT project](https://newt.nersc.gov/)
 
 Versions : 
 
-0.1.0 (Done) : a basic demo that could give FE to use 
-0.2.0 (Doing) : make it more stable and useful 
-0.3.0 (Next) :  give real users to use . 
+* 0.1.0 (Done) : a basic demo that could give FE to use 
+* 0.2.0 (Doing) : make it more stable and useful 
+* 0.3.0 (Next) :  give real users to use . 
 
