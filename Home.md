@@ -10,6 +10,12 @@ The basic framework was from the [NERSC-NEWT project](https://newt.nersc.gov/)
 
 > NEWT is bringing High Performance Computing (HPC) to the web through easy to write web applications. We think that writing applications for the web should be a simple task. We want to make HPC resources accessible and useful to scientists who are more comfortable with the web than they are with compilers, batch queues, or punched cards. Thanks to Web 2.0 APIs, we believe HPC can speak the same language as the web.
 
+SUMMARY and README is for gitbook  
+
+Home is for github wiki
+
+WorkFlow is the chart how to set and use eHPC api 
+
 Versions : 
 
 * 0.1.0 (Done) : a basic demo that could give FE to use 
