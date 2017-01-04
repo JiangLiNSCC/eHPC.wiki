@@ -14,11 +14,11 @@ APP 模块的核心是： 其他的用户（其他天河用户或网站用户 we
 
 需要的其他 API 支持 ： 
 
-账户认证 Auth
-文件传输 File
-命令执行 Command
-作业提交 Job
-费用管理 Cost * 
+* 账户认证 Auth (需增加非天河用户的认证)
+* 文件传输 File
+* 命令执行 Command
+* 作业提交 Job
+* 费用管理 Cost * 
 
 # API LIST
 
