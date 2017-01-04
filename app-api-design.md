@@ -45,7 +45,9 @@ data = {
     author/pusher : xxx , website : xxx , email : xxx , type : xxx , info : xxx  ， img : xxx 
 }
 ```
-用以说明网站的信息。如作者/发布者 ， 网站 ， 联系邮箱 ， 类型（免费，收费，），描述，图标 
+用以说明网站的信息。如作者/发布者 ， 网站 ， 联系邮箱 ， 类型（免费，收费，），描述，图标 ;
+
+还有用户使用此APP 的情况 。 授权状态 ， 作业状态  …… 
 
 ## GET app/\<app-name>？From=date0?To=date1?
 
@@ -89,6 +91,13 @@ app_args = { } , # app 自定义参数 ；app_author 可提供编辑模板
 ## GET app/\<app-name>/\<pid>/\<file-name>
 
 下载某个任务对应的文件
+
+## API FOR APP AUTHOR 
+
+来需要提供一些API 给 APP 的管理员：
+
+× APP 发布
+× APP 授权给用户
 
 # modles 
 
