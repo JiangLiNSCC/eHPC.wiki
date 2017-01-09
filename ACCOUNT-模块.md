@@ -10,5 +10,16 @@
 
 根据组名查询对应的信息 。 
 
+## POST /api/account/system?default=yes
+```data={ id='nscc-gz_**' , password='xxx' , key='werxvfwerxcvon...' }```
+
+## POST /api/account/use/<name>
+
+使用某个帐号？
+
+... ... 
+
+
+
 
  
