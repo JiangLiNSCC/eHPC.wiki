@@ -15,11 +15,29 @@
 ```
 test api: GET /api/job/<machine>
 jump to async
-{u'status': u'OK', u'output': {u'status': {u'4816213': u'Pending', u'4816214': u'Pending'}, u'nodelist': {u'4816213': u'(Priority)', u'4816214': u'(Priority)'}, u'name': {u'4816213': u'job.sh', u'4816214': u'hello'}, u'partition': {u'4816213': u'work', u'4816214': u'work'}, u'user': {u'4816213': u'sysu_hpc_dwu_1', u'4816214': u'sysu_hpc_dwu_1'}, u'time': {u'4816213': u'0:00', u'4816214': u'0:00'}, u'nodes': {u'4816213': 2, u'4816214': 2}, u'id': {u'4816213': u'4816213', u'4816214': u'4816214'}}, u'status_code': 200, u'error': u''}
+{u'status': u'OK', u'output': 
+    {u'status': {u'4816213': u'Pending', u'4816214': u'Pending'},
+     u'nodelist': {u'4816213': u'(Priority)', u'4816214': u'(Priority)'},
+     u'name': {u'4816213': u'job.sh', u'4816214': u'hello'},
+     u'partition': {u'4816213': u'work', u'4816214': u'work'},
+     u'user': {u'4816213': u'sysu_hpc_dwu_1', u'4816214': u'sysu_hpc_dwu_1'}, 
+     u'time': {u'4816213': u'0:00', u'4816214': u'0:00'},
+     u'nodes': {u'4816213': 2, u'4816214': 2},
+     u'id': {u'4816213': u'4816213', u'4816214': u'4816214'}},
+  u'status_code': 200, u'error': u''}
 
 test api: GET /api/job/<machine>/<jobid>
 
-{u'status': u'OK', u'output': {u'status': {u'4816216': u'Pending'}, u'tasks': {u'4816216': u''}, u'name': {u'4816216': u'newt_k8lm3_pc'}, u'partition': {u'4816216': u'work'}, u'time': {u'4816216': u'00:00:00'}, u'nodes': {u'4816216': 2.0}, u'id': {u'4816216': u'4816216'}, u'exitcode': {u'4816216': u'0:0'}}, u'status_code': 200, u'error': u''}
+{u'status': u'OK', u'output': 
+    {u'status': {u'4816216': u'Pending'},
+     u'tasks': {u'4816216': u''}, 
+     u'name': {u'4816216': u'newt_k8lm3_pc'}, 
+     u'partition': {u'4816216': u'work'}, 
+     u'time': {u'4816216': u'00:00:00'},
+     u'nodes': {u'4816216': 2.0},
+     u'id': {u'4816216': u'4816216'},
+     u'exitcode': {u'4816216': u'0:0'}},
+ u'status_code': 200, u'error': u''}
 
 ```
 
