@@ -22,8 +22,9 @@ POST : {"command" : "COMMAND LINE " }
 提交作业，需要登录，异步执行
 
 POST :  {"jobscript" : 作业脚本内容 , "jobfilepath" : 作业脚本路径  , 'jobconf' : 作业参数 }
+或 POST :  { "jobfile" : 已经存在的作业脚本路径  , 'jobconf' : 作业参数 }
 
-如果已经上传了作业脚本，可以直接通过　"jobfile"　指定。
+即如果已经上传了作业脚本，可以直接通过　"jobfile"　指定 ， 否则则通过 jobscript 指定内容，通过 jobfilepath 指定生成路径， 如果不指定则会在  ~/newt 下创建 。
 
 如果是新的 作业脚本内容 ，可以在　jobscript　中提供，　并通过　jobfilepath　指定创建脚本文件的位置　。
 
