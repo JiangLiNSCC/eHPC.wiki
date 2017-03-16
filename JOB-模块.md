@@ -23,7 +23,7 @@ POST : {"command" : "COMMAND LINE " }
 
 POST :  {"jobscript" : 作业脚本内容 , "jobfilepath" : 作业脚本路径  , 'jobconf' : 作业参数 }
 
-如果已经上传了作业脚本，可以直接通过　"jobfilepath"　指定。
+如果已经上传了作业脚本，可以直接通过　"jobfile"　指定。
 
 如果是新的 作业脚本内容 ，可以在　jobscript　中提供，　并通过　jobfilepath　指定创建脚本文件的位置　。
 
