@@ -25,3 +25,9 @@
 ./manager.py -t test_job.JobTest._testJobWorkFlow2 -l INFO -e -r
 组合测试，重启，可以每天一次，23:00 或 3:00 ， 提醒管理员状态是否正常。
 
+目前设置的crontab : 
+
+```
+0 22 * * * /HOME/nscc-gz_jiangli/bin/crontab_ehpc_manager.sh -t test_job.JobTest._testJobWorkFlow2 -l INFO -e -r  >> /HOME/nscc-gz_jiangli/log.ehpc_manager
+30 */8 * * * /HOME/nscc-gz_jiangli/bin/crontab_ehpc_manager.sh   >> /HOME/nscc-gz_jiangli/log.ehpc_manager
+```
