@@ -1,5 +1,5 @@
 # AUTH API LIST
-> api 2.0
+# > api 2.0
 
 ## GET /api/auth
 查询登录状态,会通过cookies 里面的 token 来验证是否登录成功
@@ -10,7 +10,7 @@
 ## DELETE /api/auth
 登出 ， 注销token 
 
-> api 3.0
+# > api 3.0
 
 ## PUT /api/auth
 ```data={ 'email' : 'lijianggs@126.com' , 'password' : 'sbiasbia' , 'username' :  'testuser1' }```
