@@ -19,17 +19,27 @@ eHPC API 是一套API接口，方便用户通过网站或本地程度，通过RE
 
 通过调用Auth api , 用户可以进行系统的登录，通过用户名和密码认证通过后，用户可以获得认证的Token , 通过Token 来进行其他API 接口的安全访问。
 
+[详细文档](https://github.com/JiangLiNSCC/eHPC/wiki/AUTH-%E6%A8%A1%E5%9D%97)
+
 ## 文件 File
 
 通过File api , 用户可以进行小文件的上传、下载；方便用户进行在线的编译、测试、作业提交的进行。
 
+[详细文档](https://github.com/JiangLiNSCC/eHPC/wiki/File-%E6%A8%A1%E5%9D%97)
+
+这个模块目前尚还有些问题，待完善
+
 ## 任务 Job 
+
+[详细文档](https://github.com/JiangLiNSCC/eHPC/wiki/JOB-%E6%A8%A1%E5%9D%97)
+
 
 通过 Job Api , 可以进行 命令的执行（api/command） ， 计算任务的提交(api/job)等。
 
 通过(api/command) , 其实就已经可以进行几乎所有对 hpc 环境的操作。
 
 而通过（api/job）,可以屏蔽不同HPC集群的调度系统的差异来进行作业的提交和管理。
+
 
 # 示意使用 eHPC api 来进行一个教育平台的编译执行流程 
 
