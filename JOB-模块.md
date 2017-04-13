@@ -1,3 +1,5 @@
+
+
 # POST /api/command/\<macchine\>
 
 执行一条命令，需要登录 , 异步执行
@@ -16,6 +18,17 @@ POST : {"command" : "COMMAND LINE " }
 {u'status': u'OK', u'output': {u'output': u'', u'retcode': 1, u'error': u"touch: cannot touch `/root/a': Permission denied\n"}, u'status_code': 200, u'error': u''}
 
 {u'status': u'OK', u'output': {u'output': u'', u'retcode': 2, u'error': u'ls: cannot open directory /root: Permission denied\n'}, u'status_code': 200, u'error': u''}
+
+# GET /api/job
+
+获取状态信息 ， 尚未实现 
+
+结果类似 ： { ‘ln3’ : { 'queue' : { 'PD': 1, 'R' : 1111, 'time' : 4 , 'health' : 0.8 , } , 'info' : { 'work' : { 'idle' : 22 , 'alloc' : '333' }  } }  }
+
+实现 ， 为保障GET 的效率 ， WS 直接从 REDIS 数据库中读取数据 ， 不同的worker 上运行不同的监控进程不停的执行测试程序往 REDIS 中写数据。这样既能保障API 的效率又能保障性能的及时可靠。 信息可附带时间戳以保障监管系统出错未工作时WS 可以探知到 。
+
+
+
 
 # POST /api/job/\<machine\>
 
