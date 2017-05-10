@@ -1,3 +1,4 @@
+```
 ## Install gcc zlib openssl 
 
 Ubuntu : 
@@ -30,4 +31,6 @@ source ~/venv_py3/bin/activate
 
 mdkir ~/git 
 cd ~/git
-git clone 
+git clone
+ 
+```
