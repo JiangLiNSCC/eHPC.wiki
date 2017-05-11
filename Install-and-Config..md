@@ -29,7 +29,7 @@ sudo apt-get install openssl
 sudo apt-get install libssl-dev
 sudo apt-get install libsqlite3-dev
 sudo apt-get install redis-server
-
+sudo apt-get install mysql-server mysql-client
 RedHat : 
 
 sudo yum install gcc
