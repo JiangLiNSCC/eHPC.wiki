@@ -1,5 +1,5 @@
 ```
-## Install gcc zlib openssl 
+## Install gcc zlib openssl sqlite redis
 
 Ubuntu : 
 
@@ -7,6 +7,8 @@ sudo apt-get install build-essential
  sudo apt-get install zlib1g.dev
 sudo apt-get install openssl
 sudo apt-get install libssl-dev
+sudo apt-get install libsqlite3-dev
+sudo apt-get install redis-server
 
 RedHat : 
 
@@ -31,6 +33,9 @@ source ~/venv_py3/bin/activate
 
 mdkir ~/git 
 cd ~/git
-git clone
- 
+git clone  https://github.com/JiangLiNSCC/eHPC.git
+cd eHPC/newt-p3
+cp newt/settings.py newt/sample_settings.py
+git checkout local
+pip install -r requirements.txt
 ```
