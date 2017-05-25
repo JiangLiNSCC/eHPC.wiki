@@ -1,13 +1,18 @@
+# 1. set hosts (For example)  改名
 ```
-### set hosts (For example)
 
 sudo vi /etc/hostname
 sudo vi /etc/hosts
 sudo reboot
 # for slurm manager nodes : mnc1 ...
 # for slurm compute nodes : ccn1 ...
-## * Set NFS storage 
+# for slurm login nodes : lnc1 ...
 
+```
+# 2. SET global filesystem (example NFS. ) 
+
+## * Set NFS storage 
+```
 sudo apt-get install nfs-kernel-server rpcbind
 ## on nfs server : 
 sudo vi /etc/exports
@@ -16,9 +21,12 @@ sudo vi /etc/exports
 ####### out vi
 
 /etc/init.d/nfs-kernel-server restart  # only need For NFS server 
-mount -t nfs -o nolock 10.133.100.67:/nfs/nfs1 /HOME  # need for all nodes
+mount -t nfs -o nolock 10.133.100.67:/nfs/nfs1 /HOME  # need for all nodes (may need `mkdir /HOME` )
+```
 
- 
+# 3. Install SLURM  
+
+
 ## Install gcc zlib openssl sqlite redis
 
 Ubuntu : 
