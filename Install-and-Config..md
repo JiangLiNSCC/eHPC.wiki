@@ -24,9 +24,14 @@ sudo vi /etc/exports
 mount -t nfs -o nolock 10.133.100.67:/nfs/nfs1 /HOME  # need for all nodes (may need `mkdir /HOME` )
 ```
 
-# 3. Install SLURM  
+# 3. Install SLURM 
+[REF](http://www.linuxidc.com/Linux/2013-02/80029.htm)  
 
+[REF SLURM DOC MYSQL](https://slurm.schedmd.com/accounting.html)
+恢复故障的节点：
+scontrol update nodename=ccn1 state=resume
 
+# 4. Install ...
 ## Install gcc zlib openssl sqlite redis
 
 Ubuntu : 
