@@ -33,7 +33,7 @@ scontrol update nodename=ccn1 state=resume
 
 # 4. Install GCC & MPI
 ```
-sudo apt-get install build-essential
+sudo apt-get install build-essential gfortran libcr-dev
 ```
 
 ```
@@ -46,6 +46,21 @@ make install
 ```
 需要重新登录terminal 才能正常使用mpirun .
 
+
+# Create users
+
+useradd testuser1
+usermod -d /HOME/testuser1 -m testuser1
+
+# Config ssh
+
+免密码登录 
+```
+cd ~/.ssh
+...
+
+```
+免host key 认证
 
 # 4. Install ...
 ## Install gcc zlib openssl sqlite redis
