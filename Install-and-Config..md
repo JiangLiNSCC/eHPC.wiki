@@ -31,6 +31,22 @@ mount -t nfs -o nolock 10.133.100.67:/nfs/nfs1 /HOME  # need for all nodes (may 
 恢复故障的节点：
 scontrol update nodename=ccn1 state=resume
 
+# 4. Install GCC & MPI
+```
+sudo apt-get install build-essential
+```
+
+```
+ wget http://www.mpich.org/static/downloads/3.2/mpich-3.2.tar.gz
+tar xvf mpich-3.2.tar.gz
+cd mpich-3.2
+./configure CC=gcc CXX=gcc F77=gfortran FC=gfortran  --with-pm=hydra  --enable-g=all
+make -j 12
+make install
+```
+需要重新登录terminal 才能正常使用mpirun .
+
+
 # 4. Install ...
 ## Install gcc zlib openssl sqlite redis
 
