@@ -80,7 +80,7 @@ RedHat :
 sudo yum install gcc
 
 ###
-
+```
 wget https://www.python.org/ftp/python/3.6.1/Python-3.6.1.tgz
 tar xvf Python-3.6.1.tgz
 cd Python-3.6.1
@@ -93,7 +93,7 @@ pip3 install virtualenv
 mkdir ~/venv_py3
 virtualenv --system-site-packages $HOME/venv_py3
 source ~/venv_py3/bin/activate
-
+```
 ###
 
 mdkir ~/git 
