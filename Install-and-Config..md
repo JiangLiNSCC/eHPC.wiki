@@ -104,8 +104,9 @@ git clone  https://github.com/JiangLiNSCC/eHPC.git
 cd eHPC/newt-p3
 cp  newt/sample_settings.py newt/settings.py
 git checkout local
-pip install -r requirements.txt
+pip install -r ../requirements.txt
 
+ python manage.py migrate
 ```
 
 ### create test user 
@@ -113,8 +114,10 @@ pip install -r requirements.txt
 ```
 (venv_py3) testuser1@mnc1:~/git/eHPC/newt-p3$ python manage.py shell
  from django.contrib.auth.models import User
-User.objects.create_user('testuser','test@test.com','test123qaz')
+User.objects.create_user('testuser','test@test.com','******')
 ```
+
+注意自己设置密码
 
 ###　run server 
 
@@ -129,6 +132,5 @@ testuser1@mnc1:~/git/eHPC/tests$ cp
 testuser1@mnc1:~/git/eHPC/tests$ DEBUG=1 python -m unittest discover 
 
 ```
-
 
 
