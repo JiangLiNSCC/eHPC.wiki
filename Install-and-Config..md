@@ -22,6 +22,10 @@ sudo vi /etc/exports
 
 /etc/init.d/nfs-kernel-server restart  # only need For NFS server 
 mount -t nfs -o nolock 10.133.100.67:/nfs/nfs1 /HOME  # need for all nodes (may need `mkdir /HOME` )
+### set auto mount : add to /etc/fstab
+10.133.100.67:/nfs/nfs1 /HOME nfs rw
+
+
 ```
 
 # 3. Install SLURM 
@@ -49,7 +53,7 @@ make install
 
 # Create users
 
-useradd testuser1
+useradd testuser1  -s /bin/bash
 usermod -d /HOME/testuser1 -m testuser1
 
 # Config ssh
