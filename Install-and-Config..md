@@ -96,6 +96,7 @@ source ~/venv_py3/bin/activate
 ```
 ###
 
+```
 mdkir ~/git 
 cd ~/git
 git clone  https://github.com/JiangLiNSCC/eHPC.git
@@ -103,13 +104,18 @@ cd eHPC/newt-p3
 cp newt/settings.py newt/sample_settings.py
 git checkout local
 pip install -r requirements.txt
+```
 
 ### create test user 
+
+```
 (venv_py3) testuser1@mnc1:~/git/eHPC/newt-p3$ python manage.py shell
  from django.contrib.auth.models import User
 User.create_user('testuser','test@test.com','xxxxxx')
+```
 
 ###　run server 
+
 (venv_py3) testuser1@mnc1:~/git/eHPC/newt-p3$ python manage.py runserver
 
 ### run worker 
