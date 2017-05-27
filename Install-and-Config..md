@@ -127,12 +127,13 @@ User.objects.create_user('testuser','test@test.com','******')
 (venv_py3) testuser1@mnc1:~/git/eHPC/newt-p3$ celery -A newt worker -Q local -l info --maxtasksperchild=1
 
 ### run test
+```
 testuser1@mnc1:~/git/eHPC/tests$ mkdir /tmp/newt_api
 testuser1@mnc1:~/git/eHPC/tests$ mkdir ../../config
 testuser1@mnc1:~/git/eHPC/tests$ cp test.conf.example ../../config/test.conf
 testuser1@mnc1:~/git/eHPC/tests$ vi ../../config/test.conf  # 修改密码为自己设置的密码
 testuser1@mnc1:~/git/eHPC/tests$ DEBUG=1 python -m unittest discover 
-
+```
 ```
 
 
