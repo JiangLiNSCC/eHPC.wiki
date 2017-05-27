@@ -63,7 +63,7 @@ cd ~/.ssh
 免host key 认证
 
 # 4. Install ...
-## Install gcc zlib openssl sqlite redis
+## Install gcc zlib openssl sqlite redis 
 
 Ubuntu : 
 ```
@@ -74,6 +74,7 @@ sudo apt-get install libssl-dev
 sudo apt-get install libsqlite3-dev
 sudo apt-get install redis-server
 sudo apt-get install mysql-server mysql-client
+sudo apt-get install git
 ```
 RedHat : 
 
@@ -97,13 +98,14 @@ source ~/venv_py3/bin/activate
 ###
 
 ```
-mdkir ~/git 
+mkdir ~/git 
 cd ~/git
 git clone  https://github.com/JiangLiNSCC/eHPC.git
 cd eHPC/newt-p3
-cp newt/settings.py newt/sample_settings.py
+cp  newt/sample_settings.py newt/settings.py
 git checkout local
 pip install -r requirements.txt
+
 ```
 
 ### create test user 
@@ -111,7 +113,7 @@ pip install -r requirements.txt
 ```
 (venv_py3) testuser1@mnc1:~/git/eHPC/newt-p3$ python manage.py shell
  from django.contrib.auth.models import User
-User.create_user('testuser','test@test.com','xxxxxx')
+User.objects.create_user('testuser','test@test.com','test123qaz')
 ```
 
 ###　run server 
@@ -122,7 +124,8 @@ User.create_user('testuser','test@test.com','xxxxxx')
 (venv_py3) testuser1@mnc1:~/git/eHPC/newt-p3$ celery -A newt worker -Q local -l info --maxtasksperchild=1
 
 ### run test
-
+testuser1@mnc1:~/git/eHPC/tests$ mkdir ../../config
+testuser1@mnc1:~/git/eHPC/tests$ cp 
 testuser1@mnc1:~/git/eHPC/tests$ DEBUG=1 python -m unittest discover 
 
 ```
