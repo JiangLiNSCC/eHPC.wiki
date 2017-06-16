@@ -1,6 +1,6 @@
 
 
-# POST /api/command/\<macchine\>
+# POST /api/command/\<machine\>
 
 执行一条命令，需要登录 , 异步执行
 
@@ -66,7 +66,7 @@ mc.open("/job/" + machine_name + '/' , data = {"jobscript" : test_batchstr , "jo
 
 可以从output 中获取成功提交后作业系统分配的jobid .
 
-# GET /api/job/<machine>
+# GET /api/job/\<machine\>
 
 获取当前自己的作业队列的信息,需要登录，异步执行
 
@@ -92,7 +92,7 @@ mc.open("/job/" + machine_name + '/' , data = {"jobscript" : test_batchstr , "jo
 
 一个作业可能会有多个作业步，这里可以看到作业步的信息。
 
-#  DELETE /api/job/<machine>
+#  DELETE /api/job/\<machine\>
 
 杀掉某个作业,需要登录，异步执行
 
